@@ -1,73 +1,154 @@
-# Welcome to your Lovable project
+🌙 Light & Dark Mode mobile App 
 
-## Project info
+📌 Project Overview
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This project is a UI/UX design and frontend implementation task completed.
+The focus of this task was to design a modern, accessible, and responsive web application with Light and Dark mode support, following current UI/UX best practices.
 
-## How can I edit this code?
+The application emphasizes:
 
-There are several ways of editing your application.
+Clean visual hierarchy
 
-**Use Lovable**
+Theme adaptability (Light & Dark mode)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Accessibility and usability
 
-Changes made via Lovable will be committed automatically to this repo.
+Responsive layout across devices
 
-**Use your preferred IDE**
+🎯 Objectives
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Design and implement Light & Dark themes
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Ensure visual consistency across both modes
 
-Follow these steps:
+Improve readability and contrast
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Create an intuitive and minimal user interface
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Follow mobile-first and responsive design principles
 
-# Step 3: Install the necessary dependencies.
-npm i
+✨ Key Features
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+🌗 Light & Dark Mode Toggle
+
+📱 Fully Responsive Design
+
+🎨 Consistent Color System for Both Themes
+
+🧭 Clear Navigation Structure
+
+♿ Accessible Contrast & Focus States
+
+⚡ Smooth UI Interactions
+
+🛠️ Tech Stack
+
+Vite
+
+React
+
+TypeScript
+
+Tailwind CSS
+
+shadcn/ui
+
+📂 Project Structure
+├── public
+│   └── assets
+│
+├── src
+│   ├── components
+│   ├── pages
+│   ├── hooks
+│   ├── styles
+│   └── assets
+│
+├── package.json
+├── tailwind.config.ts
+└── README.md
+
+🌙 Theme Design Approach
+Light Mode
+
+Clean white/neutral backgrounds
+
+High readability for daytime usage
+
+Subtle shadows and borders
+
+Dark Mode
+
+Low-light friendly color palette
+
+Reduced eye strain
+
+Balanced contrast for accessibility
+
+Both themes were designed to maintain brand consistency and usability.
+
+🚀 Getting Started
+Prerequisites
+
+Node.js (v18 or above)
+
+npm
+
+Installation & Setup
+# Clone the repository
+git clone <repository-url>
+
+# Navigate to project folder
+cd <project-name>
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The application will run locally at:
+http://localhost:5173
 
-**Use GitHub Codespaces**
+📱 Responsive Design
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+The interface adapts seamlessly to:
 
-## What technologies are used for this project?
+Desktop
 
-This project is built with:
+Tablet
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Mobile devices
 
-## How can I deploy this project?
+Special attention was given to:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Touch-friendly controls
 
-## Can I connect a custom domain to my Lovable project?
+Readable typography
 
-Yes, you can!
+Adaptive spacing
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+🧠 UI/UX Considerations
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Consistent spacing system
+
+Accessible color contrast
+
+Clear call-to-action placement
+
+Smooth theme transitions
+
+Keyboard navigation support
+
+📚 Learning Outcomes
+
+Implementing theme-based UI design
+
+Applying UI/UX principles in real projects
+
+Working with modern frontend tools
+
+Improving accessibility awareness
+
+Structuring scalable React components
